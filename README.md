@@ -75,7 +75,19 @@ After training, the model is saved as:
 ```text
 animal_detector_model.h5
 ```
+## Pre-trained Model
 
+The trained model (`animal_detector_model.h5`) is not included in this repository because of GitHub's file upload limitations.
+
+To generate the model, run:
+
+```bash
+python model_train.py
+```
+
+Alternatively, you can use your own trained model by placing it in the project root with the name:
+
+animal_detector_model.h5
 ---
 
 ## 📊 Dataset
