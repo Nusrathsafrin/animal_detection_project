@@ -87,6 +87,9 @@ The dataset consists of two classes:
 
 The dataset is split into training and validation folders before model training.
 
+## 📝 Note
+
+This repository does not include the dataset. Users can prepare their own dataset following the required folder structure and retrain the model using `model_train.py`.
 ---
 
 ## 🚀 Installation
@@ -134,29 +137,7 @@ If an animal is detected:
 
 ---
 
-## 📸 Screenshots
 
-You can add screenshots here after capturing your application.
-
-```text
-assets/
-├── home.png
-├── detection.png
-├── animal_detected.png
-└── no_animal_detected.png
-```
-
-Example:
-
-```markdown
-![Home Screen](assets/home.png)
-
-![Detection Window](assets/detection.png)
-
-![Animal Detected](assets/animal_detected.png)
-```
-
----
 
 ## 🔮 Future Improvements
 
